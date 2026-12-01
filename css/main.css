@@ -1,5 +1,5 @@
 :root {
-  --primary-bg: #0a0a0a;
+  --primary-bg: #000000;
   --secondary-bg: #171717;
   --brand-red: #dc0000;
   --primary-text: #f5f5f5;
@@ -91,7 +91,7 @@ a {
 
 .hero {
   position: relative;
-  min-height: 70vh;
+  min-height: 71vh;
   background:
     linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
     url('../assets/images/greg-rosenke-ykMF3xMBcxQ-unsplash.jpg') center / cover
@@ -138,9 +138,7 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background-color: var(--secondary-bg);
   padding: 1rem 1.2rem;
-  border: 2px solid var(--borders);
   border-radius: 8px;
 
   p {
@@ -150,4 +148,54 @@ a {
   .price {
     font-weight: 600;
   }
+}
+
+.service-details {
+  margin: 1rem;
+}
+
+.detail-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.detail-card {
+  background-color: var(--secondary-bg);
+  padding: 1rem 1.2rem;
+  border: 2px solid var(--borders);
+  border-radius: 8px;
+}
+
+.detail-header {
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--borders);
+}
+
+.service-description {
+  color: var(--secondary-text);
+}
+
+.service-features {
+  list-style: none;
+  padding: 0;
+}
+
+.service-features li {
+  margin-bottom: 12px;
+}
+
+.service-features li::before {
+  content: '✓';
+  color: #dc0000;
+  margin-right: 10px;
+}
+
+.service-btn {
+  display: block;
+  background-color: var(--brand-red);
+  border-radius: 8px;
+  width: 100%;
+  padding: 15px 20px;
+  text-align: center;
 }
