@@ -13,6 +13,7 @@ html {
 }
 
 body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-color: var(--primary-bg);
   color: var(--primary-text);
   font-size: 1.1rem;
@@ -200,17 +201,17 @@ a {
   color: var(--secondary-text);
 }
 
-.service-features {
+.features {
   list-style: none;
   padding: 0;
   padding: 1rem 0;
 }
 
-.service-features li {
+.features li {
   margin-bottom: 12px;
 }
 
-.service-features li::before {
+.features li::before {
   content: '✓';
   color: #dc0000;
   margin-right: 10px;
@@ -224,4 +225,83 @@ a {
   padding: 15px 20px;
   text-align: center;
   margin-top: auto;
+}
+
+.about-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin: 1.2rem;
+
+  .about-label {
+    color: var(--brand-red);
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    margin: 1rem 0;
+    color: var(--secondary-text);
+  }
+}
+
+.about-image {
+  margin: 1rem;
+}
+.about-content {
+  margin: 1.2rem;
+}
+
+.contact-form {
+  padding: 1rem;
+  background-color: var(--secondary-bg);
+  border-radius: 2px solid var(--borders);
+}
+
+.contact-form form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background-color: var(--primary-bg);
+  color: var(--primary-text);
+  border: 1px solid var(--borders);
+  border-radius: 6px;
+  padding: 12px;
+  font: inherit;
+  width: 100%;
+  outline: none;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px var(--primary-bg) inset;
+  -webkit-text-fill-color: var(--primary-text);
+  caret-color: var();
+}
+
+.submit-btn {
+  background-color: var(--brand-red);
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  color: var(--primary-text);
 }
