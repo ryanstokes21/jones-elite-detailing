@@ -7,9 +7,15 @@
   --borders: #303030;
 }
 
+html {
+  scroll-padding-top: 110px;
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: var(--primary-bg);
   color: var(--primary-text);
+  font-size: 1.1rem;
 }
 
 header {
@@ -152,12 +158,17 @@ a {
 
 .service-details {
   margin: 1rem;
+  h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
 }
 
 .detail-cards {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+  grid-template-columns: repeat(2, 0.4fr);
+  justify-content: center;
+  gap: 1rem;
 }
 
 .detail-card {
@@ -165,11 +176,24 @@ a {
   padding: 1rem 1.2rem;
   border: 2px solid var(--borders);
   border-radius: 8px;
+  display: flex;
+  flex-direction: column;
 }
 
 .detail-header {
   padding-bottom: 1rem;
   border-bottom: 2px solid var(--borders);
+}
+
+.service-price {
+  padding: 1rem 0;
+  color: var(--secondary-text);
+}
+
+.service-price span {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--primary-text);
 }
 
 .service-description {
@@ -179,6 +203,7 @@ a {
 .service-features {
   list-style: none;
   padding: 0;
+  padding: 1rem 0;
 }
 
 .service-features li {
@@ -198,4 +223,5 @@ a {
   width: 100%;
   padding: 15px 20px;
   text-align: center;
+  margin-top: auto;
 }
