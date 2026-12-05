@@ -337,6 +337,10 @@ input:-webkit-autofill:focus {
     gap: 20px;
   }
 
+  .nav-links.active {
+    display: flex;
+  }
+
   .service-overview {
     display: grid;
     grid-template-columns: 1fr;

@@ -7,6 +7,7 @@
   <link rel="icon" href="./assets/icons/favicon-logo.png">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/main.css">
+  <script src="./js/main.js" defer></script>
 </head>
 <body>
   <header>
@@ -211,7 +212,7 @@
       <div id="contact" class="contact-form">
           <h2>Request a Detail</h2>
           <p>Tell us about your vehicle and detailing needs.</p>
-          <form>
+          <form action="https://formspree.io/f/mqpbkpwv" method="POST" id="form">
             <div class="form-group">
               <label for="fname">First Name:</label>
               <input type="text" name="fname" id="fname">
@@ -255,6 +256,7 @@
               <textarea name="message" id="message" rows="5"></textarea>
             </div>
             <button type="submit" class="submit-btn full-width">Submit Request</button>
+            <p id="form-message"></p>
           </form>
       </div>
     </section>
