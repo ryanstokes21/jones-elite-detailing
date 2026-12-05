@@ -148,6 +148,12 @@ a {
   padding: 1rem 1.2rem;
   border-radius: 8px;
 
+  .overview-label {
+    color: var(--primary-text);
+    font-size: 1.4rem;
+    font-weight: bold;
+  }
+
   p {
     color: var(--secondary-text);
   }
